@@ -1,0 +1,20 @@
+function calcularAdubo() {
+    const area = document.getElementById('area').value;
+    const resultadoDiv = document.getElementById('resultado');
+
+    if (area > 0) {
+        // Cálculo simulado: 150kg de adubo por hectare
+        const totalAdubo = area * 150;
+        
+        resultadoDiv.style.display = 'block';
+        resultadoDiv.innerHTML = `<strong>Recomendação:</strong> Para uma área de ${area} hectares, o ideal é utilizar aproximadamente <strong>${totalAdubo} kg</strong> de adubo NPK para evitar a sobrecarga do solo.`;
+    } else {
+        alert("Por favor, digite um valor válido maior que zero.");
+    }
+}
+
+function atualizarSolo() {
+    // Simula a mudança de dados captados por um sensor IoT
+    const novaUmidade = Math.floor(Math.random() * (80 - 30 + 1)) + 30;
+    document.getElementById('umidade').innerText = novaUmidade + "%";
+}
